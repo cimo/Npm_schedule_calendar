@@ -26,7 +26,7 @@ Writed with native Typescript code and no dependencies are used.
 ```
 ...
 
-import { Csc } from "@cimo/schedule_calendar/dist/src/Main";
+import { Csc } from "@cimo/schedule_calendar/dist/src/Main.js";
 
 ...
 
